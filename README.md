@@ -2,7 +2,7 @@
 
 PLC와 산업 자동화 현장에서 필요한 도구를 만들고 공개하는 PLC 엔지니어입니다.
 
-현장 점검과 계산, 반복 업무 자동화, CAD 라벨 제작과 정보 정리에 쓰는 Android, Windows와 Web 도구를 개발합니다. MELSEC 통신 라이브러리와 브라우저 기반 실험 프로젝트도 함께 운영하고 있습니다.
+현장 점검과 계산, 반복 업무 자동화와 CAD 라벨 제작에 쓰는 Android, Windows와 Web 도구를 개발합니다. MELSEC 통신 라이브러리와 브라우저 기반 실험 프로젝트도 함께 운영하고 있습니다.
 
 [프로젝트 홈페이지](https://plcmanjp.github.io/) | [PLC 기술 블로그](https://plcman.tistory.com/)
 
@@ -12,7 +12,6 @@ PLC와 산업 자동화 현장에서 필요한 도구를 만들고 공개하는 
 |---|---|---|---|
 | 주력 앱 | PLC 업무수첩 | Android | [앱 소개](https://plcmanjp.github.io/plc-io-check-helper/) / [Google Play](https://play.google.com/store/apps/details?id=com.plciocheck.iocheck) |
 | 주력 앱 | JP's Codeless Macro Tool | Windows | [앱 소개](https://plcmanjp.github.io/codeless-macro-tool/) / [Microsoft Store](https://apps.microsoft.com/detail/9NXX9L2ZW52W) |
-| 주력 앱 | FeedGrove | Android | [앱 소개](https://plcmanjp.github.io/feedgrove/) / [Google Play](https://play.google.com/store/apps/details?id=com.plcmanjp.feedgrove) |
 | 데스크톱 도구 | Excel CAD Label Maker | Windows | [다운로드](https://github.com/plcmanjp/excel-cad-label-maker/releases/latest) / [사용 안내](https://github.com/plcmanjp/excel-cad-label-maker) |
 | 데스크톱 도구 | Q-FX Converter | Windows | [다운로드](https://github.com/plcmanjp/fx5-q-converter/releases/latest) / [공개 소스](https://github.com/plcmanjp/fx5-q-converter) |
 | 브라우저 도구 | 엔지니어 도구 16종 | Web | [웹에서 실행](https://plcmanjp.github.io/engineer-tool/) / [저장소](https://github.com/plcmanjp/engineer-tool) |
@@ -49,14 +48,6 @@ Mitsubishi MELSEC PLC에 Ethernet으로 연결해 I/O 상태와 디바이스 값
 최신 설치와 업데이트는 Microsoft Store에서 제공합니다.
 
 [Microsoft Store에서 설치](https://apps.microsoft.com/detail/9NXX9L2ZW52W) | [앱 소개](https://plcmanjp.github.io/codeless-macro-tool/) | [사용 안내와 매뉴얼](https://github.com/plcmanjp/codeless-macro-tool)
-
-### FeedGrove
-
-**Android | RSS, Atom과 웹페이지 피드 리더**
-
-RSS와 Atom을 구독하고, 공식 피드가 없는 공개 웹페이지는 파서 스튜디오로 피드를 구성하는 로컬 우선 앱입니다. 규칙 기반 다이제스트와 직접 설정해 활성화하는 선택형 Discord 전달을 지원합니다.
-
-[Google Play에서 설치](https://play.google.com/store/apps/details?id=com.plcmanjp.feedgrove) | [앱 소개](https://plcmanjp.github.io/feedgrove/) | [안내와 의견 보내기](https://github.com/plcmanjp/feedgrove)
 
 앱별 공개 저장소에서는 제품 소개, 도움말과 배포 정보를 확인할 수 있습니다. 공개 저장소가 앱 소스 코드 전체의 공개를 뜻하지는 않습니다.
 
