@@ -2,7 +2,7 @@
 
 PLC와 산업 자동화 현장에서 필요한 도구를 만들고 공개하는 PLC 엔지니어입니다.
 
-현장 점검과 계산, 반복 업무 자동화와 CAD 라벨 제작에 쓰는 Android, Windows와 Web 도구를 개발합니다. MELSEC 통신 라이브러리와 브라우저 기반 실험 프로젝트도 함께 운영하고 있습니다.
+현장 점검과 계산, 반복 업무 자동화, 3D 설비 시운전과 CAD 라벨 제작에 쓰는 Android, Windows와 Web 도구를 개발합니다. MELSEC 통신 라이브러리와 브라우저 기반 실험 프로젝트도 함께 운영하고 있습니다.
 
 [프로젝트 홈페이지](https://plcmanjp.github.io/) | [PLC 기술 블로그](https://plcman.tistory.com/)
 
@@ -12,6 +12,7 @@ PLC와 산업 자동화 현장에서 필요한 도구를 만들고 공개하는 
 |---|---|---|---|
 | 주력 앱 | PLC 업무수첩 | Android | [앱 소개](https://plcmanjp.github.io/plc-io-check-helper/) / [Google Play](https://play.google.com/store/apps/details?id=com.plciocheck.iocheck) |
 | 주력 앱 | JP's Codeless Macro Tool | Windows | [앱 소개](https://plcmanjp.github.io/codeless-macro-tool/) / [Microsoft Store](https://apps.microsoft.com/detail/9NXX9L2ZW52W) |
+| 주력 앱 | 디지털트윈맥스 | Windows | [제품 안내](https://plcmanjp.github.io/digitaltwinmax/) / [무료 버전](https://github.com/plcmanjp/digitaltwinmax/releases) |
 | 데스크톱 도구 | Excel CAD Label Maker | Windows | [다운로드](https://github.com/plcmanjp/excel-cad-label-maker/releases/latest) / [사용 안내](https://github.com/plcmanjp/excel-cad-label-maker) |
 | 데스크톱 도구 | Q-FX Converter | Windows | [다운로드](https://github.com/plcmanjp/fx5-q-converter/releases/latest) / [공개 소스](https://github.com/plcmanjp/fx5-q-converter) |
 | 브라우저 도구 | 엔지니어 도구 16종 | Web | [웹에서 실행](https://plcmanjp.github.io/engineer-tool/) / [저장소](https://github.com/plcmanjp/engineer-tool) |
@@ -48,6 +49,16 @@ Mitsubishi MELSEC PLC에 Ethernet으로 연결해 I/O 상태와 디바이스 값
 최신 설치와 업데이트는 Microsoft Store에서 제공합니다.
 
 [Microsoft Store에서 설치](https://apps.microsoft.com/detail/9NXX9L2ZW52W) | [앱 소개](https://plcmanjp.github.io/codeless-macro-tool/) | [사용 안내와 매뉴얼](https://github.com/plcmanjp/codeless-macro-tool)
+
+### 디지털트윈맥스
+
+**Windows | 3D 설비 모델로 PLC 제어 프로그램 시운전**
+
+장비를 조립하기 전에 3D 설비 모델에 실린더와 센서를 붙이고 PLC I/O 주소를 연결해 제어 프로그램을 먼저 돌려 보는 Windows 앱입니다. 무료 버전에는 MINI MPS 교육 장비와 내장 신호 시뮬레이터가 들어 있으며, GX Simulator2나 실제 Mitsubishi Q 시리즈 PLC와 연결할 수 있습니다.
+
+Windows 10/11 64비트에서 실행합니다. GX Works3 기반 FX5와 iQ-R 시리즈는 지원하지 않습니다.
+
+[제품 안내](https://plcmanjp.github.io/digitaltwinmax/) | [무료 버전 다운로드](https://github.com/plcmanjp/digitaltwinmax/releases) | [안내와 의견 제보](https://github.com/plcmanjp/digitaltwinmax)
 
 앱별 공개 저장소에서는 제품 소개, 도움말과 배포 정보를 확인할 수 있습니다. 공개 저장소가 앱 소스 코드 전체의 공개를 뜻하지는 않습니다.
 
